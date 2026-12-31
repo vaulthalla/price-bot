@@ -8,7 +8,7 @@
 [Unit]
 Description=Vaulthalla price bot
 Documentation=file:/usr/share/doc/vaulthalla-price-bot/README.Debian
-Documentation=https://github.com/valkyrianlabs/vaulthalla-price-bot
+Documentation=https://github.com/vaulthalla/price-bot
 Wants=network-online.target
 After=network-online.target
 # Without its signing key the unit fails at once with this message instead of failing to load the credential.
