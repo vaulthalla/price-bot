@@ -12,7 +12,7 @@ Build-Depends:
  libcurl4-openssl-dev (>= 7.85.0),
  libssl-dev (>= 3.0)
 Standards-Version: 4.6.2
-Homepage: https://github.com/valkyrianlabs/vaulthalla-price-bot
+Homepage: https://github.com/vaulthalla/price-bot
 
 Package: vaulthalla-price-bot
 Architecture: any

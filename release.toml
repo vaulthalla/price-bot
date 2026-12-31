@@ -8,7 +8,7 @@ requires = ">=0.8.0,<1"
 [project]
 name = "Vaulthalla Price Bot"
 package = "vaulthalla-price-bot"
-repository = "valkyrianlabs/vaulthalla-price-bot"
+repository = "vaulthalla/price-bot"
 
 [version]
 canonical = "VERSION"
